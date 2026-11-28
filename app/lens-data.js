@@ -547,6 +547,15 @@ export const DEALS = [
     proof: "Doorbuster: save $228.01 off the $398 comp. value; deal trackers call it the lowest price ever.",
   },
   {
+    id: "bb-airpods-pro-3", name: "Apple AirPods Pro 3", cat: "Audio", store: "Best Buy",
+    sale: 149.99, usual: 249, ref: "list",
+    url: "https://www.bestbuy.com/black-friday",
+    source: "9to5Toys — Best Buy main event, 26 Nov",
+    verdict: "strong",
+    proof: "$99.01 off list — but Amazon has the same earbuds for $149, a dollar less.",
+    group: "airpods-pro-3",
+  },
+  {
     id: "bb-mba-m5-13", name: "Apple MacBook Air M5 13-inch (16GB/512GB)", cat: "Laptops", store: "Best Buy",
     sale: 1049, usual: 1299, ref: "comp",
     url: "https://www.bestbuy.com/black-friday",
