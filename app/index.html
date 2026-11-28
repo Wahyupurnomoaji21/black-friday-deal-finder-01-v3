@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealLens — Black Friday Deal Finder</title>
+<meta name="description" content="DealLens checks Black Friday and Cyber Monday deals by hand: sale price, usual price, discount and an honest verdict on every deal.">
+<link rel="stylesheet" href="./lens.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>Deal<span class="lens">Lens</span></h1>
+    <p class="tagline">Black Friday deal finder — every price checked 28 Nov 2026, every verdict earned.</p>
+  </div>
+  <ul class="stats">
+    <li><b id="stat-deals">–</b><span>deals checked</span></li>
+    <li><b id="stat-newlows">–</b><span>new lows</span></li>
+    <li><b id="stat-stores">–</b><span>stores</span></li>
+    <li><b id="stat-save">–</b><span>biggest single saving</span></li>
+  </ul>
+</header>
+
+<main id="list-view">
+  <div class="toolbar">
+    <input type="search" id="search" placeholder="Search a product or store…" aria-label="Search deals">
+    <label>Category <select id="category" aria-label="Filter by category"></select></label>
+    <label>Store <select id="store" aria-label="Filter by store"></select></label>
+    <label>Min. discount <select id="min-pct" aria-label="Minimum discount">
+      <option value="0">Any</option>
+      <option value="25">25% off+</option>
+      <option value="40">40% off+</option>
+      <option value="50">50% off+</option>
+    </select></label>
+    <label>Verdict <select id="verdict" aria-label="Filter by verdict">
+      <option value="all">Any verdict</option>
+      <option value="new-low">New low</option>
+      <option value="strong">Strong price</option>
+      <option value="routine">Routine sale</option>
+    </select></label>
+    <label><input type="checkbox" id="new-lows-only"> New lows only</label>
+    <label>Sort <select id="sort" aria-label="Sort deals"></select></label>
+    <button type="button" id="clear-filters">Clear filters</button>
+  </div>
+  <p class="result-line"><span id="result-count">Loading deals…</span><span id="active-filters"></span></p>
+  <div class="grid" id="deal-grid"></div>
+</main>
+
+<main id="deal-detail" class="detail" hidden></main>
+
+<footer class="method">
+  <h2>How DealLens checks a deal</h2>
+  <p>Every price on this page was read on 28 Nov 2026 from the store or the deals roundup named on the card. The sale price is shown next to its reference — the store's own was-price, the maker's list price, or Best Buy's comp. value — and the card says which one it is, because a comp. value is not proof the item ever sold for that much.</p>
+  <p>Verdicts: NEW LOW means the source calls it the lowest price ever seen for the item. STRONG PRICE means a genuinely big cut off the reference price. ROUTINE SALE means a small, ordinary cut — or a price another store beats, in which case the card says so. Discounts are computed from the two prices, never typed in by hand.</p>
+  <p>Prices move fast on Black Friday weekend. Check the store listing before you pay — the link on each card opens the store or the roundup that showed the price.</p>
+</footer>
+
+<script type="module" src="./lens-app.js"></script>
+</body>
+</html>
